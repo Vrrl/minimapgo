@@ -1,16 +1,26 @@
-<!doctype html>
-<html lang="en">
-<head>
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/style.css">
-    <title>Phaser React Template</title>
-</head>
+    <title>MiniMap:GO - Dust 2 Edition</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui-container">
+      <div class="score-box ct-score">CT: <span id="score-ct">0</span></div>
+      <div id="timer">1:55</div>
+      <div class="score-box tr-score">TR: <span id="score-tr">0</span></div>
+    </div>
 
-<body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <canvas id="game-canvas" width="800" height="800"></canvas>
+    <div id="overlay"></div>
 
-</body>
+    <div id="info">
+      WASD: Mover | MOUSE: Mirar/Atirar | E: Plantar C4 (Nos Bombsites Vermelhos) <br />
+      Você é o jogador VERDE (Time TR). Plante a bomba no A ou B.
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
+
